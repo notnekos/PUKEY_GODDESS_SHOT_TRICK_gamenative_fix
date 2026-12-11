@@ -12,9 +12,9 @@ Vibecoded using GPT-6.2 Sol (XHigh) by two-sentence prompt and some wine log
 
 ## Installation
 
-1. Build yourself or copy "version.dll" from releases in game folder
+1. Build yourself or copy "version.dll" from releases
  * Open Container -> Go to D:/ (Downloads folder), copy version.dll
-2. Paste version.dll to `PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64` (near) `PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe`
+2. Paste version.dll to `A:/PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64` (near) `PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe`
 3. Open container settings -> Environment. Add `WINEDLLOVERRIDES` with value `version=n,b`
 4. Start the game. Green screen should be fixed!
 
