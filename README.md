@@ -1,4 +1,4 @@
-# Исправление видео Electra для GameNative
+# Fixing Electra video for GameNative
 
 Mod (dll) for game PUKEY GODDESS SHOT TRICK that fixes GameNative incompatibility  when you have green screen instead of cutscenes and some gifs.
 
